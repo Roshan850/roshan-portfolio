@@ -1,12 +1,26 @@
-./node_modules
-/dist
-/.env
-/.env.local
-/.env.development
-/.env.test
-/.env.production
-/.vscode
-.DS_Store
+# Dependencies
+node_modules/
+
+# Environment variables — NEVER COMMIT
+.env
+.env.local
+.env.production
+
+# Build outputs
+dist/
+build/
+.next/
+
+# Logs
 *.log
-*.tsbuildinfo
-coverage
+logs/
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Vercel / Render
+.vercel
+.render
